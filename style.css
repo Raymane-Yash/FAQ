@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+
+}
+
+h1{
+    text-align: center;
+    margin-top: 20px;
+    background-color: #f75151;
+    padding: 30px;
+    color: aliceblue;
+}
+
+.faq{
+    text-align: center;
+    background-color: #a5a2a2;
+    margin: 20px 0px;
+    padding: 20px;
+        box-shadow: -3px 1px 6px 0px black;
+}
+
+.faq h3{
+    color: aliceblue;
+    margin-bottom: 5px;
+    cursor: pointer;
+
+}
+
+.faq p{
+    color: rgb(5, 87, 5);
+    display: none;
+}
